@@ -23,7 +23,7 @@ spec:
           image: docker.n8n.io/n8nio/n8n:2.42.2
           ports:
             - containerPort: 5678
-              protocal: TCP
+              protocol: TCP
 
           envFrom:
             - configMapRef:
@@ -38,7 +38,7 @@ spec:
             - name: n8n-data
               mountPath: /home/node/.n8n
 
-      restartpolicy: Alyways
+      restartPolicy: Alyways
 
       volumes:
         - name: n8n-data
