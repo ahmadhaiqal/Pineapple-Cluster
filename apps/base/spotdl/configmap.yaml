@@ -30,7 +30,7 @@ data:
       --target /tmp/python-packages "yt-dlp[default]" mutagen
     export PYTHONPATH="/tmp/python-packages${PYTHONPATH:+:$PYTHONPATH}"
 
-    run_dir=$(mktemp -d /data/media/music/.spotdl-run.XXXXXX)
+    run_dir=$(mktemp -d /tmp/.spotdl-run.XXXXXX)
     trap 'rm -rf "$run_dir"' 0
     fail=0
     while IFS= read -r url || [ -n "$url" ]; do
@@ -73,6 +73,7 @@ data:
   archive_playlists.py: |
     import os
     import re
+    import shutil
     import sys
     from collections import defaultdict
     from pathlib import Path
@@ -215,7 +216,9 @@ data:
             archive_names.add(name)
             print(f'{name}: {len(tracks)} songs')
         for staged, destination in publications:
-            staged.replace(destination)
+            tmp_dest = destination.with_name(f'.{destination.name}.tmp')
+            shutil.copyfile(staged, tmp_dest)
+            tmp_dest.replace(destination)
         # Reserve this prefix for generated archive playlists only.
         # Audio files are never deleted.
         for old in ROOT.glob('Archive - *.m3u8'):
