@@ -19,7 +19,7 @@ spec:
 
       containers:
         - name: firefly-iii
-          image: fireflyiii/core:version-6.4.8
+          image: fireflyiii/core:version-6.7.23
           ports:
             - containerPort: 8080
               protocal: TCP

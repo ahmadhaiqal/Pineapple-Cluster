@@ -12,7 +12,7 @@ spec:
         spec:
           containers:
             - name: renovate
-              image: renovate/renovate:44.132.2
+              image: renovate/renovate:45.56.0
               args:
                 - ahmadhaiqal/Pineapple-Cluster
 

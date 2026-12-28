@@ -21,7 +21,7 @@ spec:
   chart:
     spec:
       chart: longhorn
-      version: "1.9.0" # sequential minors only — see note above
+      version: "1.10.5" # sequential minors only (1.9 -> 1.10; next: 1.11 -> 1.12 -> 1.13) — see note above
       sourceRef:
         kind: HelmRepository
         name: longhorn

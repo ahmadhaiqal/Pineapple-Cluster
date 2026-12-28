@@ -47,7 +47,7 @@ spec:
 
       containers:
         - name: navidrome
-          image: deluan/navidrome:pr-4713
+          image: deluan/navidrome:0.65.0
           ports:
             - containerPort: 4533
               protocol: TCP

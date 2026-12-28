@@ -39,7 +39,7 @@ spec:
               name: data
               mountPath: /data
           - name: deno
-            image: denoland/deno:2.9.7
+            image: denoland/deno:2.9.10
             command:
             - sh
             - -c

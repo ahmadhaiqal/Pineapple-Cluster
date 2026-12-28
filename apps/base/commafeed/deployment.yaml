@@ -19,7 +19,7 @@ spec:
 
       containers:
         - name: commafeed
-          image: athou/commafeed:7.3.2-postgresql
+          image: athou/commafeed:8.0.0
           ports:
             - containerPort: 8082
               protocal: TCP

@@ -35,7 +35,7 @@ spec:
 
       containers:
         - name: radarr
-          image: lscr.io/linuxserver/radarr:6.2.1.10461-ls305
+          image: lscr.io/linuxserver/radarr:7.0.3.10918-ls329
           ports:
             - containerPort: 7878
               protocol: TCP
