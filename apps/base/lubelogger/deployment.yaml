@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: lubelogger
-          image: ghcr.io/hargata/lubelogger:v1.7.5
+          image: ghcr.io/hargata/lubelogger:v1.7.7
           ports:
             - containerPort: 8080
               protocol: TCP
