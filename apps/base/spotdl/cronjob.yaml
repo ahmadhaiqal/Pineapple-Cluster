@@ -50,7 +50,7 @@ spec:
               mountPath: /tools
           containers:
           - name: spotdl
-            image: spotdl/spotify-downloader:nightly@sha256:29fb40019560c48ab8e26701b94e2b06eb3b19c380eccf798e66a217be78b91c
+            image: spotdl/spotify-downloader:nightly@sha256:1473567f5f06c1e749cd0a4fe82fb08f5cdca6da4ce83e1233d9d4e51adaa932
             imagePullPolicy: IfNotPresent
             env:
             - name: HOME
